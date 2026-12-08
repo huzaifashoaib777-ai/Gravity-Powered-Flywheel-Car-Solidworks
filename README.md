@@ -2,8 +2,7 @@
 
 **Course:** ME-213 Engineering Dynamics (MTS 47-B)  
 **Institution:** Department of Mechatronics Engineering, CEME, NUST  
-**Supervisor:** Dr. Faisal
-**Team Members:** Huzaifa Shoaib, Haider Ali, Muhammad Hassan, Mudassar Ahmad 
+**Supervisor:** Dr. Faisal **Team Members:** Huzaifa Shoaib, Haider Ali, Muhammad Hassan, Mudassar Ahmad 
 
 An end-to-end engineering project combining **physical prototype fabrication**, **analytical Newtonian & work-energy modelling**, an **interactive 2D HTML/JavaScript physics simulator**, and a **1:1 scale 3D SolidWorks 2026 kinematic assembly** of a gravity-powered flywheel car.
 
