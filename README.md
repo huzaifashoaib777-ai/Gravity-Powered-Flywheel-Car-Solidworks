@@ -57,7 +57,6 @@ Built in **SolidWorks 2026** from **11 unique `.SLDPRT` files (22 total instance
 
 ## Limitations & Future Work
 
-- **Experimental Benchmarking:** Replace hand-pull tests with a compact dense `1.00 kg` mass, directly weigh the car and measure $r$ with a vernier calliper, and record a fixed-camera run next to a tape measure.
 - **Model Refinements:** Incorporate bearing friction, rotational inertia of the tyres/axles/flywheel, string layer radius variation, and taller towers to extend the `4.56 s` powered phase.
 
 ## License
