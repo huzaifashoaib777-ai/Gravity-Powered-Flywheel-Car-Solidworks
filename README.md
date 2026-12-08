@@ -2,8 +2,8 @@
 
 **Course:** ME-213 Engineering Dynamics (MTS 47-B)  
 **Institution:** Department of Mechatronics Engineering, CEME, NUST  
-**Supervisor:** Dr. Faisal  
-**Team Members:** Huzaifa Shoaib, Muhammad Hassan, Mudassar Ahmad, Haider Ali
+**Supervisor:** Dr. Faisal Hafeez
+**Team Members:** Huzaifa Shoaib, Haider Ali, Muhammad Hassan, Mudassar Ahmad 
 
 An end-to-end engineering project combining **physical prototype fabrication**, **analytical Newtonian & work-energy modelling**, an **interactive 2D HTML/JavaScript physics simulator**, and a **1:1 scale 3D SolidWorks 2026 kinematic assembly** of a gravity-powered flywheel car.
 
@@ -50,7 +50,7 @@ Built in **SolidWorks 2026** from **11 unique `.SLDPRT` files (22 total instance
 | `Small_Driving_Wheel.SLDPRT` | Drive & Pulley Wheels (×2) | `Ø45 × 18` treaded pulley/drive wheels |
 | `Top_Large_Flywheel.SLDPRT` | Upper Flywheel Rotor | `Ø140 × 26` concentric flywheel |
 
-## How to Open & Simulate
+## How to Open & Simulate Files
 
 1. **3D SolidWorks Kinematics:** Download all `.SLDPRT` files and `Flywheel_Car_Final_Assembly.SLDASM` into one local folder, open the `.SLDASM` in SolidWorks, and rotate any wheel or the top flywheel to verify the `45:140` coupled motion and `1:1` axle synchronization.
 2. **2D Interactive Physics Simulator:** Open `gravity_car_simulation.html` in any web browser to adjust hanging mass, car mass, $\mu_k$, $\mu_r$, winding radius, drop height, and tower spacing with live telemetry and force vectors.
